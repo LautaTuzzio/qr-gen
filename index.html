@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Código QR</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.rawgit.com/davidshimjs/qrcodejs/gh-pages/qrcode.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>📱 Generador de Código QR</h1>
+        <p class="subtitle">Ingresá un link para tu proyecto y generá el QR para compartirlo en la Expo Técnica.</p>
+        
+        <div class="input-group">
+            <input type="url" id="urlInput" placeholder="https://ejemplo.com" required>
+            <button id="generateBtn">Generar QR</button>
+        </div>
+
+        <div class="customization">
+            <div class="color-options">
+                <span>Color:</span>
+                <label><input type="radio" name="color" value="#000000" checked> Negro</label>
+                <label><input type="radio" name="color" value="#4CAF50"> Verde</label>
+                <label><input type="radio" name="color" value="#2196F3"> Azul</label>
+                <label><input type="radio" name="color" value="#F44336"> Rojo</label>
+            </div>
+            <div class="size-options">
+                <span>Tamaño:</span>
+                <select id="sizeSelect">
+                    <option value="128">128px</option>
+                    <option value="192" selected>192px</option>
+                    <option value="256">256px</option>
+                    <option value="320">320px</option>
+                </select>
+            </div>
+        </div>
+
+        <div id="qrcode" class="qrcode-container"></div>
+        
+        <button id="downloadBtn" class="download-btn" disabled>
+            Descargar QR 📥
+        </button>
+
+        <p class="tip">Tip: probalo con la cámara del celu para ver si abre tu proyecto 😉</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
